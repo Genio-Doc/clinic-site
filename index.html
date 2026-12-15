@@ -38,6 +38,22 @@
 
 <main id="main">
 
+  <!-- ══════════════════════════════════════════════════════════════════════
+       شريط الإعلانات والتنبيهات — إعلان واحد بس، ومخفي دلوقتي.
+       عشان يظهر: امسح كلمة  hidden  من سطر <section> اللي تحت ده.
+       عشان يختفي تاني: رجّع كلمة  hidden  مكانها.
+       نص الإعلان: اكتبه في سطر <p class="announce__text"> اللي تحت، بين
+       العلامتين، سطر واحد قصير بس.
+       والتسمية القصيرة اللي جنبه (إعلان / تنبيه / العيادة أجازة) في سطر
+       <span class="announce__tag">.
+       ══════════════════════════════════════════════════════════════════════ -->
+  <section class="announce" id="announce" hidden>
+    <div class="wrap announce__inner">
+      <span class="announce__tag">إعلان</span>
+      <p class="announce__text"></p>
+    </div>
+  </section>
+
   <section class="hero">
     <div class="wrap hero__grid">
       <div class="hero__text">
@@ -108,6 +124,29 @@
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 16 16 8M9 8h7v7"/></svg>
         </a>
       </aside>
+    </div>
+  </section>
+
+  <section class="section section--band" id="work">
+    <div class="wrap">
+      <h2 class="section__title">مجالات العمل</h2>
+      <ul class="work__grid">
+        <li class="work__card">
+          <svg class="work__mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3.6 20.4 12 12 20.4 3.6 12Z" fill="none" stroke="#B08A3C" stroke-width="1.3"/><circle cx="12" cy="12" r="1.7" fill="#B08A3C"/></svg>
+          <h3 class="work__title">جراحات المخ</h3>
+          <p class="work__text">الحالات التي تحتاج تدخلًا جراحيًا داخل الجمجمة.</p>
+        </li>
+        <li class="work__card">
+          <svg class="work__mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3.6 20.4 12 12 20.4 3.6 12Z" fill="none" stroke="#B08A3C" stroke-width="1.3"/><circle cx="12" cy="12" r="1.7" fill="#B08A3C"/></svg>
+          <h3 class="work__title">جراحات الأعصاب</h3>
+          <p class="work__text">الحالات التي تؤثر على وظيفة الأعصاب وتحتاج تدخلًا جراحيًا.</p>
+        </li>
+        <li class="work__card">
+          <svg class="work__mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3.6 20.4 12 12 20.4 3.6 12Z" fill="none" stroke="#B08A3C" stroke-width="1.3"/><circle cx="12" cy="12" r="1.7" fill="#B08A3C"/></svg>
+          <h3 class="work__title">جراحات العمود الفقري</h3>
+          <p class="work__text">الحالات التي تؤثر على العمود الفقري أو الحبل الشوكي وتحتاج تدخلًا جراحيًا.</p>
+        </li>
+      </ul>
     </div>
   </section>
 
