@@ -511,14 +511,14 @@ ul { padding: 0; list-style: none; }
   border: 1px solid var(--hair);
   border-top: 2px solid var(--gold);
   border-radius: var(--radius);
-  padding: 22px 24px 24px;
+  padding: 20px 22px 22px;
   box-shadow: var(--shadow);
 }
 
 .work__mark {
-  width: 22px;
-  height: 22px;
-  margin-bottom: 12px;
+  width: 20px;
+  height: 20px;
+  margin-bottom: 10px;
 }
 
 .work__title {
@@ -527,14 +527,6 @@ ul { padding: 0; list-style: none; }
   font-weight: 700;
   font-size: 1.12rem;
   line-height: 1.5;
-}
-
-.work__text {
-  margin-top: 8px;
-  color: var(--grey);
-  font-size: 0.96rem;
-  line-height: 1.75;
-  text-wrap: pretty;
 }
 
 /* --- footer -------------------------------------------------------------- */
